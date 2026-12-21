@@ -1,0 +1,27 @@
+{
+  "name": "ツウキュウボ｜通級指導の週予定と出席簿",
+  "short_name": "ツウキュウボ",
+  "description": "通級指導教室の先生のためのアプリです。個別の週予定に○や✕をつけるだけで、出席簿・指導した時間数・在籍校への報告書に反映されます。振替・中止・休みの理由も記録。今使っている表計算の週予定も、そのまま貼って取りこめます。PINで暗号化して保存",
+  "id": "/tsuukyuu-bo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
